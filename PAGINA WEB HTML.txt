@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasión por el emparrillado</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Encabezado -->
+    <header class="bg-slate-800 text-white shadow-lg">
+        <div class="container mx-auto px-4 py-6">
+            <h1 class="text-4xl font-bold text-center">Pasión por el emparrillado</h1>
+        </div>
+    </header>
+
+    <!-- Menú de Navegación -->
+    <nav class="bg-slate-600 sticky top-0 z-10">
+        <div class="container mx-auto flex justify-center">
+            <a href="#inicio" class="text-white py-3 px-6 hover:bg-slate-500 transition duration-300">Inicio</a>
+            <a href="#datos" class="text-white py-3 px-6 hover:bg-slate-500 transition duration-300">Datos</a>
+            <a href="#fotos" class="text-white py-3 px-6 hover:bg-slate-500 transition duration-300">Fotos</a>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main class="container mx-auto p-4 md:p-8">
+
+        <!-- Sección de Inicio -->
+        <section id="inicio" class="mb-12 bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-3xl font-bold mb-4 text-slate-800 border-b-4 border-slate-500 pb-2">El Deporte de la Estrategia y la Fuerza</h2>
+            <p class="text-lg leading-relaxed">
+                El fútbol americano es mucho más que solo un juego de contacto; es un deporte que combina estrategia, atletismo y una increíble disciplina de equipo. Dos equipos compiten en un campo de 100 yardas, buscando llevar el ovoide a la zona de anotación rival para marcar un touchdown. Cada jugada es una batalla táctica, desde los pases largos del mariscal de campo hasta las poderosas carreras de los corredores.
+            </p>
+        </section>
+
+        <!-- Sección de Datos Curiosos -->
+        <section id="datos" class="mb-12 bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-3xl font-bold mb-4 text-slate-800 border-b-4 border-slate-500 pb-2">Datos que no conocías</h2>
+            <div class="space-y-4 text-lg">
+                <p><strong class="text-slate-700">Giro de alta velocidad:</strong> Por la forma aerodinámica del balón, un mariscal de campo puede hacerlo girar hasta 600 revoluciones por minuto en un pase. Esta rotación le da estabilidad y precisión para viajar por el aire.</p>
+                <p><strong class="text-slate-700">Un deporte de muchos jugadores:</strong> Aunque solo hay 11 jugadores por equipo en el campo, una plantilla completa de la NFL puede tener hasta 53 jugadores, divididos en equipos de ofensiva, defensiva y equipos especiales.</p>
+            </div>
+        </section>
+
+        <!-- Sección de Fotos -->
+        <section id="fotos" class="mb-12">
+            <h2 class="text-3xl font-bold mb-4 text-slate-800 border-b-4 border-slate-500 pb-2 bg-white p-6 rounded-t-lg shadow-md">Galería del Juego</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="bg-white rounded-b-lg shadow-md overflow-hidden">
+                    <img src="https://images.pexels.com/photos/1171084/pexels-photo-1171084.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Un jugador de fútbol americano atrapando un pase" class="w-full h-auto object-cover transition duration-500 transform hover:scale-105">
+                </div>
+                <div class="bg-white rounded-b-lg shadow-md overflow-hidden">
+                     <img src="https://images.pexels.com/photos/270278/pexels-photo-270278.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Vista aérea de un estadio de fútbol americano" class="w-full h-auto object-cover transition duration-500 transform hover:scale-105">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de Página -->
+    <footer class="bg-slate-800 text-white text-center p-4 mt-8">
+        <p>&copy; 2025 - Gracias por visitar</p>
+    </footer>
+
+</body>
+</html>
